@@ -1,10 +1,15 @@
 This is a sample of the database:
 
 ==> Affiliations.txt <==
+
 000015F7	department of studies in physics manasagangothri mysore 570 006 india
+
 00009BB7	lightup technologies ab lunastigen 5 s 141 44 huddinge sweden
+
 00011EE4	centre for geoinf technology gfz german research centre for geosci potsdam germany
+
 00016545	ecole national superieure des science de l information et des bibliotheques villeurbanne france
+
 0001C486	tno institute of production and logistics research apeldoorn 7300 am the netherlands
 
 ==> Authors.txt <==
