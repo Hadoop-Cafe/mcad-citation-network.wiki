@@ -1,5 +1,5 @@
-# Filename
-## Column number	Column description
+##  Filename
+##  Column number	Column description
 
 ### Affiliations.txt
 1. 	Affiliation ID
