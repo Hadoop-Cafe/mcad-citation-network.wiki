@@ -2,22 +2,20 @@ This is a sample of the database:
 
 ==> Affiliations.txt <==
 
-000015F7	department of studies in physics manasagangothri mysore 570 006 india
-
+`000015F7	department of studies in physics manasagangothri mysore 570 006 india
 00009BB7	lightup technologies ab lunastigen 5 s 141 44 huddinge sweden
-
 00011EE4	centre for geoinf technology gfz german research centre for geosci potsdam germany
-
 00016545	ecole national superieure des science de l information et des bibliotheques villeurbanne france
+0001C486	tno institute of production and logistics research apeldoorn 7300 am the netherlands`
 
-0001C486	tno institute of production and logistics research apeldoorn 7300 am the netherlands
 
 ==> Authors.txt <==
-00001972	dimitris keridis
+
+`00001972	dimitris keridis
 0000197B	arsen uvelin
 00001B1B	ernst alker
 00001F05	nancy praill
-00003216	alois treichel
+00003216	alois treichel`
 
 ==> Conferences.txt <==
 000A0216	DSD 2010	DSD 2010 : EUROMICRO DIGITAL SYSTEM DESIGN	Lille, France	http://www.iuma.ulpgc.es/dsd10/	2010-09-01Z	2010-09-03Z		2010-03-15Z	2010-04-26Z	2010-05-31Z
