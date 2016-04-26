@@ -132,8 +132,8 @@ This is a sample of the database:
 
 ### ==> PaperUrls.txt <==
 
-`00000075	http://www.researchgate.net/publication/14268125_Mechanical_malfunction_of_the_Leksell_Gamma_Knife_during_patient_treatment`
-`0000007D	http://link.springer.com/chapter/10.1007/978-1-4613-1033-4_15`
-`00000080	http://adsabs.harvard.edu/abs/1997IEDL...18..150L`
-`00000084	http://adsabs.harvard.edu/abs/1995JGR...100.7877M`
-`00000118	http://www.researchgate.net/publication/221860720_A_proof_of_convergence_of_the_concave-convex_procedure_using_Zangwill's_theory`
+`00000075	http://www.researchgate.net/publication/14268125_Mechanical_malfunction_of_the_Leksell_Gamma_Knife_during_patient_treatment
+0000007D	http://link.springer.com/chapter/10.1007/978-1-4613-1033-4_15
+00000080	http://adsabs.harvard.edu/abs/1997IEDL...18..150L
+00000084	http://adsabs.harvard.edu/abs/1995JGR...100.7877M
+00000118	http://www.researchgate.net/publication/221860720_A_proof_of_convergence_of_the_concave-convex_procedure_using_Zangwill's_theory`
